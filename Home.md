@@ -11,5 +11,6 @@ https://dyball.wordpress.com/2016/09/28/01-asp-net-core-angular-2-angular2multis
 ###2 - Adding Angular 2 
 https://dyball.wordpress.com/2016/09/28/02-asp-net-core-angular-2-adding-angular-2/
 
-###Next - Using CSHTML pages with razor in place off flat HTML templates for your Angular 2 views
+###Next 
+Using CSHTML pages with razor in place off flat HTML templates for your Angular 2 views
 ( more coming )
