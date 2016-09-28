@@ -8,5 +8,8 @@ https://dyball.wordpress.com/2016/09/27/part-1-using-angular-2-with-asp-net-core
 ###1 - Creating the base ASP.Net Core Project
 https://dyball.wordpress.com/2016/09/28/01-asp-net-core-angular-2-angular2multispa/
 
-###Next - adding Angular 2
+###2 - Adding Angular 2 
+https://dyball.wordpress.com/2016/09/28/02-asp-net-core-angular-2-adding-angular-2/
+
+###Next - Using CSHTML pages with razor in place off flat HTML templates for your Angular 2 views
 ( more coming )
