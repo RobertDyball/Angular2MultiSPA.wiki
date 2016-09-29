@@ -11,6 +11,9 @@ https://dyball.wordpress.com/2016/09/28/01-asp-net-core-angular-2-angular2multis
 ###2 - Adding Angular 2 
 https://dyball.wordpress.com/2016/09/28/02-asp-net-core-angular-2-adding-angular-2/
 
+###3 - Using Razor
+https://dyball.wordpress.com/2016/09/29/3-asp-net-core-angular-2-dont-waste-your-razor/
+
 ###Next 
-Using CSHTML pages with razor in place off flat HTML templates for your Angular 2 views
+Using Bootstrap 4 and adding a simple Web API data service
 ( more coming )
